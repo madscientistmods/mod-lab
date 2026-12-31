@@ -14,5 +14,5 @@ export async function api(request,env){
  const now=new Date().toISOString();const cutoff=new Date(Date.now()-3600000).toISOString();
  const count=await env.DB.prepare('SELECT count(*) AS n FROM posts WHERE rate_key=? AND created_at>?').bind(key,cutoff).first();
  if(count?.n>=8)return json({error:'Please wait before submitting another message.'},429);
- await env.DB.prepare("INSERT INTO posts (id,topic,username,avatar,body,created_at,status,rate_key) VALUES (?,?,?,?,?,?,'pending',?)").bind(crypto.randomUUID(),topic,username,avatar,body,now,key).run();return json({status:'pending'},201);
+ await env.DB.prepare("INSERT INTO posts (id,topic,username,avatar,body,created_at,status,rate_key) VALUES (?,?,?,?,?,?,'approved',?)").bind(crypto.randomUUID(),topic,username,avatar,body,now,key).run();return json({status:'approved'},201);
 }

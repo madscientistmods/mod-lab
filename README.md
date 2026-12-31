@@ -2,7 +2,7 @@
 Public-facing catalog scaffold for Mad Scientist Mods. The production site will use versioned GitHub Releases for approved patch packages. The private release preview contains the Walking Party IPS review candidate; no game ROMs or saves are distributed.
 
 ## Development
-The static frontend lives in public/. Serve with any static HTTP server. For the community backend, worker/api.mjs uses D1 and drizzle/0000_comments.sql. All submissions start pending and only approved posts are displayed. Never store credentials in the source. Before public launch, connect a moderator dashboard or operate the queue via an authorized database interface, and confirm the release assets and public gallery with Aaron.
+The static frontend lives in public/. Serve with any static HTTP server. For the community backend, worker/api.mjs uses D1 and drizzle/0000_comments.sql. New submissions are immediately visible; rate limiting, input limits, and HTML escaping remain in place. Never store credentials in the source. Before public launch, add an optional removal/reporting workflow and confirm the release assets and public gallery with Aaron.
 
 ## Release process
 1. Build and test the mod; compare the IPS round trip against the known output.
