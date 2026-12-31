@@ -7,7 +7,7 @@ const mods=[
 {id:'dissidia-tactics',title:'Dissidia Tactics',game:'Final Fantasy Tactics',category:'Versus',image:'dissidia.png',status:'In development',desc:'Tactical crossover battles and experiments with fighters from across Final Fantasy.',shots:[['dissidia.png','Unit selection experiment']]}];
 const esc=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
 const avatarGroups={'Final Fantasy VI':['Terra','Locke','Edgar','Sabin','Celes','Shadow','Cyan','Gau','Setzer','Mog','Relm','Strago','Gogo','Umaro','General Leo','Kefka'],'Chrono Trigger':['Crono','Marle','Lucca','Frog','Robo','Ayla','Magus']};
-const art={Terra:'terra',Locke:'locke',Edgar:'edgar',Sabin:'sabin',Cyan:'cyan','General Leo':'leo'};
+const art=Object.fromEntries(Object.values(avatarGroups).flat().map(n=>[n,n==='General Leo'?'leo':n.toLowerCase()]));
 const avaIcon=a=>art[a]?'<img src="assets/avatar/'+art[a]+'.png" alt="">':'<span class="glyph">◆</span>';
 const tag=m=>'<span class="tag '+(m.id==='walking-party'?'ready':'wip')+'">'+m.status+'</span>';
 let game='',category='',query='',avatar='Terra',board='general';
