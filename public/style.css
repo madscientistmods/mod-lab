@@ -8,3 +8,8 @@
 .shot img{width:100%;height:auto;aspect-ratio:auto;object-fit:contain}
 .avatars{grid-template-columns:repeat(auto-fill,minmax(82px,1fr));max-height:none}
 .avatar img{width:70px;height:70px}
+
+/* Sprites sit directly on the menu and comments. */
+.avatar img,.thread img{background:transparent;border-radius:0}
+.thread img{width:64px;height:64px}
+.thread .badge{width:64px}
