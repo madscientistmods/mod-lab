@@ -13,3 +13,6 @@
 .avatar img,.thread img{background:transparent;border-radius:0}
 .thread img{width:64px;height:64px}
 .thread .badge{width:64px}
+
+/* Fine white outline like the original 16-bit menu portrait slot. */
+.avatar img,.thread img{border:1px solid #eef2ff;border-radius:3px;box-shadow:none;background:transparent}
