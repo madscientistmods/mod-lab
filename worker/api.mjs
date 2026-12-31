@@ -1,5 +1,5 @@
 const topics=new Set(['general','ideas','support','walking-party','battle-lab','deep-magic','guardia-duel','dissidia-tactics']);
-const avatars=new Set(['Terra','Locke','Edgar','Sabin','Celes','Shadow','Cyan','Gau','Setzer','Mog','Relm','Strago','Gogo','Umaro','General Leo','Kefka','Crono','Marle','Lucca','Frog','Robo','Ayla','Magus']);
+const avatars=new Set(['Terra','Locke','Edgar','Sabin','Celes','Shadow','Cyan','Gau','Setzer','Mog','Relm','Strago','Gogo','Umaro','General Leo','Kefka','Crono','Marle','Lucca','Frog','Robo','Ayla','Magus',"Mario","Luigi","Goomba","Koopa Troopa","Piranha Plant","Goomboss","Shy Guy","Blooper","Big Yoshi","Thwomp","Wario","Waluigi","Pile Driver Micro-Goomba","King Boo","Lakitu","Foreman Spike","Jumpman","Kamek","Bullet Bill","Power Bowser","Wart","Dry Bones","Shy Gal & Shy Guy","Vivian","Geno","Ninji","Bowsette","MX Luigi","Fawful","Heavy Bowser","MX","Bowser Jr.","Ultra Instinct Luigi","King Bowser"]);
 const json=(v,status=200)=>new Response(JSON.stringify(v),{status,headers:{'content-type':'application/json; charset=utf-8','cache-control':'no-store','x-content-type-options':'nosniff'}});
 export async function api(request,env){
  const u=new URL(request.url);if(u.pathname!='/api/posts')return json({error:'Not found'},404);

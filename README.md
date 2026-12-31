@@ -10,4 +10,4 @@ The static frontend lives in public/. Serve with any static HTTP server. For the
 3. Link a versioned GitHub Release from the catalog. Other projects remain marked in development.
 4. Review screenshots and public release notes. Keep all private development records separate.
 
-The private preview has the initial playable-character avatar selector. All 23 initial character choices have visual sprites: FFVI field sprites and Chrono Trigger battle screenshot crops. Further NPC and alternate costume variants can be added later.
+The private preview has the initial playable-character avatar selector. 57 avatar choices use a single full-body pose from the local source sprite sheets: 16 FFVI, 7 Chrono Trigger, and 34 Mario Lab characters. No screenshot crops.
